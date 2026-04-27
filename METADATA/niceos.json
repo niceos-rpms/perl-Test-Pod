@@ -1,0 +1,113 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-test-pod:perl-test-pod:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "findutils",
+      "make",
+      "perl",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(File::Find)",
+      "perl(File::Spec)",
+      "perl(Pod::Simple) >= 3.05",
+      "perl(Test::Builder)",
+      "perl(Test::Builder::Tester) >= 1.02",
+      "perl(Test::More) >= 0.62",
+      "perl(strict)",
+      "perl(warnings)"
+    ],
+    "Requires": [
+      "perl(File::Find)",
+      "perl(Pod::Simple) >= 3.05",
+      "perl(Test::More) >= 0.62",
+      "perl-Test-Harness",
+      "perl-Test-Pod = 1.52-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Test-Pod@1.52-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "7122cd10c3ff13030b93b50807f9adae286e518056ffdfcf73eecbfbf890f75d",
+  "metadata_format": 2,
+  "package_dir": "perl-Test-Pod",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Test-Pod.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Test-Pod-1.52.tar.gz",
+        "gost12": "15d173d5c5dd40a5e84c7d5de2aa8b79e74dc268f88d5db82d4754f32fe93589",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Test-Pod-1.52.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/E/ET/ETHER/Test-Pod-1.52.tar.gz",
+        "sha256": "60a8dbcc60168bf1daa5cc2350236df9343e9878f4ab9830970a5dde6fe8e5fc",
+        "size": 11841,
+        "token": "https://cpan.metacpan.org/authors/id/E/ET/ETHER/Test-Pod-1.52.tar.gz",
+        "wanted": "Test-Pod-1.52.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.52-1",
+    "gost12": "60db0ed825e8fe36780d9346f4b162ddd88087526363d9f2979deddbe06856a1",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Test-Pod",
+    "preprocessed_sha256": "6203e0e9a3243391edaaa3cc40f9066684b879365627ae98a5d6130e9dc4d921",
+    "release": "1",
+    "sha256": "12878573a17ff3024b4a2ee58cb3b12978f1987fc9947e7a87c4b74bce169140",
+    "summary": "Test POD files for correctness",
+    "url": "https://metacpan.org/release/Test-Pod",
+    "version": "1.52"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

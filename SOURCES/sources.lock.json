@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Test-Pod-1.52.tar.gz",
+      "gost12": "15d173d5c5dd40a5e84c7d5de2aa8b79e74dc268f88d5db82d4754f32fe93589",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Test-Pod-1.52.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/E/ET/ETHER/Test-Pod-1.52.tar.gz",
+      "sha256": "60a8dbcc60168bf1daa5cc2350236df9343e9878f4ab9830970a5dde6fe8e5fc",
+      "size": 11841,
+      "token": "https://cpan.metacpan.org/authors/id/E/ET/ETHER/Test-Pod-1.52.tar.gz",
+      "wanted": "Test-Pod-1.52.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Test-Pod",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.52-1",
+    "name": "perl-Test-Pod",
+    "release": "1",
+    "version": "1.52"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Test-Pod.spec",
+    "gost12": "60db0ed825e8fe36780d9346f4b162ddd88087526363d9f2979deddbe06856a1",
+    "preprocessed_sha256": "6203e0e9a3243391edaaa3cc40f9066684b879365627ae98a5d6130e9dc4d921",
+    "sha256": "12878573a17ff3024b4a2ee58cb3b12978f1987fc9947e7a87c4b74bce169140"
+  }
+}

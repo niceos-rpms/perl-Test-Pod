@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Test-Pod"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Test-Pod",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Test-Pod"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.52-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "12878573a17ff3024b4a2ee58cb3b12978f1987fc9947e7a87c4b74bce169140"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "7122cd10c3ff13030b93b50807f9adae286e518056ffdfcf73eecbfbf890f75d"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Test-Pod@1.52-1",
+      "type": "library",
+      "version": "1.52-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "60a8dbcc60168bf1daa5cc2350236df9343e9878f4ab9830970a5dde6fe8e5fc"
+        }
+      ],
+      "name": "Test-Pod-1.52.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/E/ET/ETHER/Test-Pod-1.52.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Test-Pod-1.52.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Test-Pod"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Test-Pod",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Test-Pod"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.52-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "12878573a17ff3024b4a2ee58cb3b12978f1987fc9947e7a87c4b74bce169140"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "7122cd10c3ff13030b93b50807f9adae286e518056ffdfcf73eecbfbf890f75d"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Test-Pod@1.52-1",
+      "type": "library",
+      "version": "1.52-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
